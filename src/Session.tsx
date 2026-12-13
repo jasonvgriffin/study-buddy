@@ -8,6 +8,8 @@ import { PbqForm } from './PbqForm';
 import { itemExplanations } from './lib/pbq';
 import { sessionDeckLabel } from './lib/deckLabel';
 import { resumeButtonLabel } from './lib/resumeButton';
+import { detectCert } from './lib/comptia';
+import { questionVideoLink } from './lib/questionVideo';
 import { elapsedMs, liveScore, skippedUnanswered } from './lib/session';
 import { navigate } from './nav';
 import { WatchLesson } from './bits';
@@ -33,6 +35,8 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
     () => ({ question: [], explanation: [], items: new Map() }),
   );
   const [zoom, setZoom] = useState<string | null>(null);
+  const [unknownHold, setUnknownHold] = useState<{ elapsed: number } | null>(null);
+  const sawUnknownReveal = useRef(false);
   const keyRef = useRef<((event: KeyboardEvent) => void) | null>(null);
   const presentation = useRef<{ id: string; seed: number }>({ id: '', seed: 1 });
 
@@ -43,13 +47,13 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
   }, []);
 
   useEffect(() => {
-    if (!session || session.status !== 'active') return;
+    if (!session || session.status !== 'active' || unknownHold) return;
     const timer = window.setInterval(() => {
       setNow(Date.now());
       void study.syncTimer(sessionId);
     }, 500);
     return () => window.clearInterval(timer);
-  }, [session?.status, sessionId, study]);
+  }, [session?.status, sessionId, study, unknownHold]);
 
   const revealedCard = reveal
     ? study.snap?.cards.find((card) => card.id === reveal.cardId) ?? null
@@ -71,6 +75,33 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
     if (!card) return;
     document.getElementById('study-question')?.scrollIntoView({ block: 'start' });
   }, [card?.id]);
+
+  useLayoutEffect(() => {
+    if (!unknownHold) {
+      sawUnknownReveal.current = false;
+      return;
+    }
+    if (reveal) {
+      sawUnknownReveal.current = true;
+      return;
+    }
+    if (!sawUnknownReveal.current || !session || session.status === 'finished') return;
+    if (!document.getElementById('study-question')) return;
+    const sessionIdToRelease = session.id;
+    const sittingIsActive = session.status === 'active';
+    let inner = 0;
+    const outer = requestAnimationFrame(() => {
+      inner = requestAnimationFrame(() => {
+        if (!document.getElementById('study-question')) return;
+        setUnknownHold(null);
+        if (sittingIsActive) void study.releaseHeldClock(sessionIdToRelease);
+      });
+    });
+    return () => {
+      cancelAnimationFrame(outer);
+      if (inner) cancelAnimationFrame(inner);
+    };
+  }, [reveal, card?.id, unknownHold, session?.status, session?.id, study]);
 
   useEffect(() => {
     if (!card) return;
@@ -115,15 +146,37 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
   const total = session.kind === 'exam' ? session.originalCount : session.cardIds.length;
   const positionIndex = card ? session.cardIds.indexOf(card.id) : session.index;
   const score = liveScore(session);
-  const elapsed = elapsedMs(session, session.status === 'active' ? now : session.updatedAt);
+  const elapsed =
+    unknownHold && session.runningSince != null
+      ? unknownHold.elapsed
+      : elapsedMs(session, session.status === 'active' && !unknownHold ? now : session.updatedAt);
   const remaining = session.timeLimitMs != null ? Math.max(0, session.timeLimitMs - elapsed) : null;
   const paused = session.status !== 'active';
   const resumeSittingLabel = resumeButtonLabel(sessionDeckLabel(session, study.snap?.decks ?? []));
   const graded = card ? choiceGraded(card) : false;
   const multi = graded && !!card && card.correctLabels.length > 1;
   const pbq = card?.pbq ?? null;
+  const lettered = shown.length > 0 && !pbq;
   const pbqNotes = pbq && card ? itemExplanations(pbq, card.explanation) : null;
   const href = card ? lessonHref(card) : null;
+  const messerDeck = card ? study.snap?.decks.find((item) => item.id === card.deckId) : null;
+  const messerVideo = card
+    ? questionVideoLink({
+        certId: detectCert([
+          study.snap?.subjects.find((item) => item.id === card.subjectId)?.name,
+          messerDeck?.name,
+          messerDeck?.sourceFileName,
+          card.examCode,
+          card.section,
+        ]),
+        objective: card.objective,
+        objectiveTitle: card.objectiveTitle,
+        domainName: card.domainName,
+        question: card.question,
+        lessonUrl: card.lessonUrl,
+        videoStartSec: card.videoStartSec,
+      })
+    : null;
   const required = graded && card ? card.correctLabels.length : 0;
   const skippedIds = skippedUnanswered(session);
   const showSkipReview = session.skipReview && !reveal && session.status !== 'finished';
@@ -132,6 +185,7 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
   const submit = (chosen: string[], correct: boolean, result?: AnswerResult) => {
     if (!card || reveal || paused || pendingRef.current) return;
     const resolved: AnswerResult = result ?? (correct ? 'correct' : 'incorrect');
+    if (resolved === 'unknown') setUnknownHold({ elapsed: elapsedMs(session, Date.now()) });
     const gradedCorrect = resolved === 'correct';
     gradeFeedback(gradedCorrect);
     pendingRef.current = true;
@@ -215,7 +269,12 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
               ? 'Skipped questions'
               : `Question ${Math.min(positionIndex + 1, Math.max(total, 1))} of ${total}`}
           </strong>
-          <span data-testid="elapsed">{formatDuration(elapsed)}</span>
+          <span
+            data-testid="elapsed"
+            data-clock={session.status === 'active' && session.runningSince != null && !unknownHold ? 'running' : 'held'}
+          >
+            {formatDuration(elapsed)}
+          </span>
         </div>
         <p data-testid="live-score" style={{ margin: 0 }}>
           {score.percent == null
@@ -249,7 +308,12 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
         ) : null}
       </div>
       {paused && session.status !== 'finished' ? (
-        <button className="btn btn-primary btn-block home-continue" data-testid="resume" type="button" onClick={() => void study.resume(session.id)}>
+        <button
+          className="btn btn-primary btn-block home-continue"
+          data-testid="resume"
+          type="button"
+          onClick={() => void (unknownHold ? study.resumeWhileHeld(session.id) : study.resume(session.id))}
+        >
           <span className="home-continue-label">{resumeSittingLabel}</span>
         </button>
       ) : (
@@ -324,6 +388,18 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
             {card.objective ? ` · ${card.objective}` : ''}
           </p>
           <h2 className="question">{card.question}</h2>
+          {messerVideo ? (
+            <a
+              className="lesson-link"
+              data-testid="messer-question-link"
+              data-video-kind={messerVideo.kind}
+              href={messerVideo.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {messerVideo.label}
+            </a>
+          ) : null}
           <p className="kbd-hint muted" data-testid="kbd-hint" style={{ margin: 0 }}>
               {shown.length
                 ? multi
@@ -433,34 +509,38 @@ export function SessionScreen({ sessionId }: { sessionId: string }) {
           ) : null}
           {reveal ? (
             <div className="stack">
-              <p data-testid="result" className={reveal.correct ? 'result-correct' : 'result-wrong'} style={{ margin: 0 }}>
-                <span className="result-icon" aria-hidden="true">
-                  {reveal.correct ? '✓' : '✗'}
-                </span>{' '}
-                {reveal.correct ? 'Correct' : 'Incorrect'}
-              </p>
-              {!reveal.correct && !graded && !pbq && card.answer ? (
-                <p data-testid="correct-answer" style={{ margin: 0 }}>
-                  {card.answer}
-                </p>
-              ) : null}
-              {pbq && figures.explanation.length ? (
-                <div className="stack">
-                  {figures.explanation.map((src) => (
-                    <img key={src} className="figure-img" data-testid="explanation-figure" src={src} alt="Figure from your PDF" />
-                  ))}
-                </div>
-              ) : null}
-              {!pbq ? (
-                <div className="stack">
-                  <p data-testid="explanation" style={{ margin: 0 }}>
-                    {explanationText}
+              {lettered ? null : (
+                <>
+                  <p data-testid="result" className={reveal.correct ? 'result-correct' : 'result-wrong'} style={{ margin: 0 }}>
+                    <span className="result-icon" aria-hidden="true">
+                      {reveal.correct ? '✓' : '✗'}
+                    </span>{' '}
+                    {reveal.correct ? 'Correct' : 'Incorrect'}
                   </p>
-                  {figures.explanation.map((src) => (
-                    <img key={src} className="figure-img" data-testid="explanation-figure" src={src} alt="Figure from your PDF" />
-                  ))}
-                </div>
-              ) : null}
+                  {!reveal.correct && !graded && !pbq && card.answer ? (
+                    <p data-testid="correct-answer" style={{ margin: 0 }}>
+                      {card.answer}
+                    </p>
+                  ) : null}
+                  {pbq && figures.explanation.length ? (
+                    <div className="stack">
+                      {figures.explanation.map((src) => (
+                        <img key={src} className="figure-img" data-testid="explanation-figure" src={src} alt="Figure from your PDF" />
+                      ))}
+                    </div>
+                  ) : null}
+                  {!pbq ? (
+                    <div className="stack">
+                      <p data-testid="explanation" style={{ margin: 0 }}>
+                        {explanationText}
+                      </p>
+                      {figures.explanation.map((src) => (
+                        <img key={src} className="figure-img" data-testid="explanation-figure" src={src} alt="Figure from your PDF" />
+                      ))}
+                    </div>
+                  ) : null}
+                </>
+              )}
               {href ? (
                 <WatchLesson
                   href={href}

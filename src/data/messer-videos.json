@@ -1,0 +1,2898 @@
+{
+  "source": "Professor Messer course pages. Each youtubeId is the embed on that lesson page, and YouTube oEmbed named Professor Messer as the author.",
+  "checked": "2026-12-13",
+  "exams": {
+    "220-1201": [
+      {
+        "objective": "0.1",
+        "objectiveTitle": "Introduction",
+        "title": "How to Pass Your A+ 220-1201 and 220-1202 Exams",
+        "youtubeId": "AIfIA7hEgrw"
+      },
+      {
+        "objective": "1.1",
+        "objectiveTitle": "Laptop Hardware",
+        "title": "Laptop Hardware",
+        "youtubeId": "zODZ0i-Iark"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Mobile Device Configuration",
+        "title": "Connecting Mobile Devices",
+        "youtubeId": "Iis2-_89YvQ"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Mobile Device Configuration",
+        "title": "Mobile Device Accessories",
+        "youtubeId": "14iM8lLBS0c"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "Mobile Connectivity",
+        "title": "Mobile Device Networks",
+        "youtubeId": "1LADZLBV3vo"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "Mobile Connectivity",
+        "title": "Mobile Device Management",
+        "youtubeId": "NhGi9M4JP7g"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Ports and Protocols",
+        "title": "Introduction to IP",
+        "youtubeId": "RRFjKXxYJdM"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Ports and Protocols",
+        "title": "Common Ports",
+        "youtubeId": "_qGlbfZ44hg"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Wireless Networks",
+        "title": "Wireless Network Technologies",
+        "youtubeId": "aTuaEk5hnAs"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Network Services",
+        "title": "Network Services",
+        "youtubeId": "Z-9mkqi2ELI"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Network Configurations",
+        "title": "DNS Configuration",
+        "youtubeId": "lAHqO9sDVy4"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Network Configurations",
+        "title": "DHCP",
+        "youtubeId": "HwUqCZFx6wk"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Network Configurations",
+        "title": "VLANs and VPNs",
+        "youtubeId": "Z1wPgxsx4GI"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Network Devices",
+        "title": "Network Devices",
+        "youtubeId": "0hd6_bx0ydo"
+      },
+      {
+        "objective": "2.6",
+        "objectiveTitle": "Network Configurations",
+        "title": "IPv4 and IPv6",
+        "youtubeId": "yubEz-ZEVwY"
+      },
+      {
+        "objective": "2.6",
+        "objectiveTitle": "Network Configurations",
+        "title": "Assigning IP Addresses",
+        "youtubeId": "nU5ko6cQWmc"
+      },
+      {
+        "objective": "2.7",
+        "objectiveTitle": "Network Connections",
+        "title": "Internet Connection Types",
+        "youtubeId": "iN2QnGFl06E"
+      },
+      {
+        "objective": "2.7",
+        "objectiveTitle": "Network Connections",
+        "title": "Network Types",
+        "youtubeId": "PBEXIMeqRNY"
+      },
+      {
+        "objective": "2.8",
+        "objectiveTitle": "Network Tools",
+        "title": "Network Tools",
+        "youtubeId": "CHQQgjtrhYU"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Displays",
+        "title": "Display Types",
+        "youtubeId": "xOyialyd4JU"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Displays",
+        "title": "Display Attributes",
+        "youtubeId": "fmrWo8swzyU"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "Network Cables",
+        "youtubeId": "29X5Ho3m2KU"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "568A and 568B Colors",
+        "youtubeId": "1w42VC2_JYo"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "Optical Fiber",
+        "youtubeId": "poQdq2APqic"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "Peripheral Cables",
+        "youtubeId": "JGuVE-3CvT4"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "Video Cables",
+        "youtubeId": "FK1b4stA2hk"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "Storage Cables",
+        "youtubeId": "YM4pig2XYCo"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "Adapters and Converters",
+        "youtubeId": "3GkSvmeuhe8"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "Copper Connectors",
+        "youtubeId": "VO8C3lrWlVU"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Cables and Connectors",
+        "title": "Fiber Connectors",
+        "youtubeId": "Qxbp-c23cYY"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Memory",
+        "title": "An Overview of Memory",
+        "youtubeId": "JylKt1N6o0I"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Memory",
+        "title": "Memory Technologies",
+        "youtubeId": "HU-qsVtpnM0"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Storage Devices",
+        "title": "Storage Devices",
+        "youtubeId": "UfLNl8-c9VM"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Storage Devices",
+        "title": "RAID",
+        "youtubeId": "5E16qftlfRY"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "Motherboard Form Factors",
+        "youtubeId": "dbxM_LFMXpw"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "Motherboard Expansion Slots",
+        "youtubeId": "QvPX1XJwJH8"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "Motherboard Connections",
+        "youtubeId": "UjJwjjwa6Q0"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "Motherboard Compatibility",
+        "youtubeId": "O5wA53NYv1M"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "The BIOS",
+        "youtubeId": "TgUxAM8rjyg"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "BIOS Settings",
+        "youtubeId": "QfJkU0vD3gg"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "HSM and TPM",
+        "youtubeId": "qLSV_lpM_Mk"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "CPU Features",
+        "youtubeId": "4RPVQQd2sOM"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "Expansion Cards",
+        "youtubeId": "KtipbKR8rqo"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Motherboards",
+        "title": "Cooling",
+        "youtubeId": "qC306MGytR8"
+      },
+      {
+        "objective": "3.6",
+        "objectiveTitle": "Power",
+        "title": "Computer Power",
+        "youtubeId": "gK0SYCnWoIM"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Multifunction Devices",
+        "title": "Multifunction Devices",
+        "youtubeId": "ctAOL7WyEUY"
+      },
+      {
+        "objective": "3.8",
+        "objectiveTitle": "Printers",
+        "title": "Laser Printer Maintenance",
+        "youtubeId": "hp2DfL6KxwA"
+      },
+      {
+        "objective": "3.8",
+        "objectiveTitle": "Printers",
+        "title": "Inkjet Printers",
+        "youtubeId": "qIIiTWNnWuQ"
+      },
+      {
+        "objective": "3.8",
+        "objectiveTitle": "Printers",
+        "title": "Inkjet Printer Maintenance",
+        "youtubeId": "yRjKpaQQw1k"
+      },
+      {
+        "objective": "3.8",
+        "objectiveTitle": "Printers",
+        "title": "Thermal Printers",
+        "youtubeId": "izk4zbSkUTg"
+      },
+      {
+        "objective": "3.8",
+        "objectiveTitle": "Printers",
+        "title": "Thermal Printer Maintenance",
+        "youtubeId": "emKON9CAjks"
+      },
+      {
+        "objective": "3.8",
+        "objectiveTitle": "Printers",
+        "title": "Impact Printers",
+        "youtubeId": "wkSlTGmPlWU"
+      },
+      {
+        "objective": "3.8",
+        "objectiveTitle": "Printers",
+        "title": "Impact Printer Maintenance",
+        "youtubeId": "KCLqKxFsEOM"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Virtualization",
+        "title": "Virtualization Concepts",
+        "youtubeId": "xXOIdDWUNGU"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Virtualization",
+        "title": "Virtualization Services",
+        "youtubeId": "wPB_C7hOY-8"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Cloud Computing",
+        "title": "Cloud Models",
+        "youtubeId": "KZxAY5ssUxc"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Cloud Computing",
+        "title": "Cloud Characteristics",
+        "youtubeId": "XzNnFbY0dMQ"
+      },
+      {
+        "objective": "5.1",
+        "objectiveTitle": "Troubleshooting Hardware",
+        "title": "Troubleshooting Hardware",
+        "youtubeId": "HgeURynWn_w"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Troubleshooting Storage",
+        "title": "Troubleshooting Storage Devices",
+        "youtubeId": "aVIuyHCNPCE"
+      },
+      {
+        "objective": "5.3",
+        "objectiveTitle": "Troubleshooting Displays",
+        "title": "Troubleshooting Display Issues",
+        "youtubeId": "KXZu72i1eX8"
+      },
+      {
+        "objective": "5.4",
+        "objectiveTitle": "Troubleshooting Mobile Devices",
+        "title": "Troubleshooting Mobile Devices",
+        "youtubeId": "huQwiY4kiko"
+      },
+      {
+        "objective": "5.5",
+        "objectiveTitle": "Troubleshooting Networks",
+        "title": "Troubleshooting Networks",
+        "youtubeId": "VBDS_kOHhVk"
+      },
+      {
+        "objective": "5.6",
+        "objectiveTitle": "Troubleshooting Printers",
+        "title": "Troubleshooting Printers",
+        "youtubeId": "_BhO_nYod0o"
+      }
+    ],
+    "220-1202": [
+      {
+        "objective": "1.1",
+        "objectiveTitle": "Operating Systems",
+        "title": "Operating Systems Overview",
+        "youtubeId": "IhcZqUs1IF8"
+      },
+      {
+        "objective": "1.1",
+        "objectiveTitle": "Operating Systems",
+        "title": "File Systems",
+        "youtubeId": "lwCu2rpXP1E"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Installing Operating Systems",
+        "title": "Installing Operating Systems",
+        "youtubeId": "SoDrALxWWTg"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Installing Operating Systems",
+        "title": "Upgrading Windows",
+        "youtubeId": "KUD7v9nHiL4"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "Microsoft Windows",
+        "title": "An Overview of Windows",
+        "youtubeId": "B7JZ6rfH06Q"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "Microsoft Windows",
+        "title": "Windows Features",
+        "youtubeId": "uvreKWR__FA"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "The Windows OS",
+        "title": "Task Manager",
+        "youtubeId": "iyUyHTelPeQ"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "The Windows OS",
+        "title": "The Microsoft Management Console",
+        "youtubeId": "e0KInDq-6Pw"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "The Windows OS",
+        "title": "Additional Windows Tools",
+        "youtubeId": "kLIUVFTTdcA"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "The Windows Command Line",
+        "title": "Windows Command Line Tools",
+        "youtubeId": "iLgAwxmTSzI"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "The Windows Command Line",
+        "title": "The Windows Network Command Line",
+        "youtubeId": "FOaw5aPO0ZI"
+      },
+      {
+        "objective": "1.6",
+        "objectiveTitle": "Windows Settings",
+        "title": "The Windows Control Panel",
+        "youtubeId": "AhGWshIRcKw"
+      },
+      {
+        "objective": "1.6",
+        "objectiveTitle": "Windows Settings",
+        "title": "Windows Settings",
+        "youtubeId": "0qfZtEZCvn0"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "Windows Networking",
+        "title": "Windows Network Technologies",
+        "youtubeId": "1OlbYiS-xHY"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "Windows Networking",
+        "title": "Configuring Windows Firewall",
+        "youtubeId": "ZmtkzwzVDaE"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "Windows Networking",
+        "title": "Windows IP Address Configuration",
+        "youtubeId": "wA0BV7FzH9Q"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "Windows Networking",
+        "title": "Windows Network Connections",
+        "youtubeId": "Ir1Yhigsdtw"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "macOS",
+        "title": "macOS Overview",
+        "youtubeId": "6Xg4VbEfx88"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "macOS",
+        "title": "macOS System Preferences",
+        "youtubeId": "vhf6FMK1BOk"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "macOS",
+        "title": "macOS Features",
+        "youtubeId": "J5aZyz-ng7A"
+      },
+      {
+        "objective": "1.9",
+        "objectiveTitle": "Linux",
+        "title": "Linux",
+        "youtubeId": "cpc3bHzWKG4"
+      },
+      {
+        "objective": "1.10",
+        "objectiveTitle": "Installing Applications",
+        "title": "Installing Applications",
+        "youtubeId": "G2Equ2pG7aY"
+      },
+      {
+        "objective": "1.11",
+        "objectiveTitle": "Cloud Productivity",
+        "title": "Cloud Productivity Tools",
+        "youtubeId": "FTRbdIjK1DU"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Security Measures",
+        "title": "Physical Security",
+        "youtubeId": "ZseOfNiOaYM"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Security Measures",
+        "title": "Physical Access Security",
+        "youtubeId": "X1v63NhrcP4"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Security Measures",
+        "title": "Logical Security",
+        "youtubeId": "xU_OoSXTVHA"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Security Measures",
+        "title": "Authentication and Access",
+        "youtubeId": "4U0WRPkDPhM"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Windows Security",
+        "title": "Defender Antivirus",
+        "youtubeId": "zAArPlmVssU"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Windows Security",
+        "title": "Windows Firewall",
+        "youtubeId": "VecgTIZTG1g"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Windows Security",
+        "title": "Windows Security Settings",
+        "youtubeId": "SR7tw10W5YU"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Windows Security",
+        "title": "Active Directory",
+        "youtubeId": "GuWMKVTMD7k"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Wireless Security",
+        "title": "Wireless Encryption",
+        "youtubeId": "oQV7ZLu25KI"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Wireless Security",
+        "title": "Authentication Methods",
+        "youtubeId": "zj9bqo_s0yE"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Malware",
+        "title": "Malware",
+        "youtubeId": "lB5VwnsUG3E"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Malware",
+        "title": "Anti-malware Tools",
+        "youtubeId": "u2oKe31twIU"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Social Engineering",
+        "youtubeId": "9xtzpbY1n9I"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Denial of Service",
+        "youtubeId": "00dFDSv03EQ"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "On-Path Attacks",
+        "youtubeId": "STiRgWoRtI4"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Zero-Day Attacks",
+        "youtubeId": "H3mG-ovnXJc"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Password Attacks",
+        "youtubeId": "JEBzY5QjYAY"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Insider Threats",
+        "youtubeId": "3cgrALf45zs"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "SQL Injection Attacks",
+        "youtubeId": "yAt4DO8dUNM"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Cross-site Scripting",
+        "youtubeId": "BIO49rnHCQM"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Business Email Compromise",
+        "youtubeId": "8HoIOlYk82g"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Supply Chain Attacks",
+        "youtubeId": "iw3aytkhi_I"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Social Engineering",
+        "title": "Security Vulnerabilities",
+        "youtubeId": "bReDIugJDyA"
+      },
+      {
+        "objective": "2.6",
+        "objectiveTitle": "Malware Removal",
+        "title": "Removing Malware",
+        "youtubeId": "job81SfpQNU"
+      },
+      {
+        "objective": "2.7",
+        "objectiveTitle": "Security Best Practices",
+        "title": "Security Best Practices",
+        "youtubeId": "6OR_EiHoG8k"
+      },
+      {
+        "objective": "2.8",
+        "objectiveTitle": "Mobile Device Security",
+        "title": "Mobile Device Security",
+        "youtubeId": "WNWFV4r_6Wk"
+      },
+      {
+        "objective": "2.9",
+        "objectiveTitle": "Data Destruction",
+        "title": "Data Destruction",
+        "youtubeId": "VCQpo2pas1o"
+      },
+      {
+        "objective": "2.10",
+        "objectiveTitle": "SOHO Networks",
+        "title": "Securing a SOHO Network",
+        "youtubeId": "pq_CKhYYYVQ"
+      },
+      {
+        "objective": "2.11",
+        "objectiveTitle": "Browser Security",
+        "title": "Browser Security",
+        "youtubeId": "aIcO1ZMj92U"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Troubleshooting Windows",
+        "title": "Troubleshooting Windows",
+        "youtubeId": "qIenQsBAg2U"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Troubleshooting Mobile Devices",
+        "title": "Troubleshooting Mobile Devices",
+        "youtubeId": "F5NxaV7t6Bc"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Troubleshooting Mobile Device Security",
+        "title": "Troubleshooting Mobile Device Security",
+        "youtubeId": "_nsBbRwyNMo"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Troubleshooting Security",
+        "title": "Troubleshooting Security Issues",
+        "youtubeId": "OCLOLvwgdMY"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Documentation and Support Systems",
+        "title": "Ticketing Systems",
+        "youtubeId": "EzjHn6vvrsI"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Documentation and Support Systems",
+        "title": "Asset Management",
+        "youtubeId": "aYp60Y9_bbg"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Documentation and Support Systems",
+        "title": "Document Types",
+        "youtubeId": "LVNSo06uPqM"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Change Management",
+        "title": "Change Management",
+        "youtubeId": "AhcQlR73Bo4"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Backup and Recovery",
+        "title": "Managing Backups",
+        "youtubeId": "xJc7-KM-Fsk"
+      },
+      {
+        "objective": "4.4",
+        "objectiveTitle": "Safety",
+        "title": "Managing Electrostatic Discharge",
+        "youtubeId": "sDlVVU3oAlA"
+      },
+      {
+        "objective": "4.4",
+        "objectiveTitle": "Safety",
+        "title": "Safety Procedures",
+        "youtubeId": "JZ5Ht_wzyt8"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Environmental Impacts",
+        "title": "Environmental Impacts",
+        "youtubeId": "FqWHM4Sws1M"
+      },
+      {
+        "objective": "4.6",
+        "objectiveTitle": "Privacy and Policies",
+        "title": "Incident Response",
+        "youtubeId": "jKhIYQioCE8"
+      },
+      {
+        "objective": "4.6",
+        "objectiveTitle": "Privacy and Policies",
+        "title": "Privacy, Licensing, and Policies",
+        "youtubeId": "FnRB3yS_Qxo"
+      },
+      {
+        "objective": "4.7",
+        "objectiveTitle": "Communication and Professionalism",
+        "title": "Professionalism",
+        "youtubeId": "8kKg8RJHAFQ"
+      },
+      {
+        "objective": "4.7",
+        "objectiveTitle": "Communication and Professionalism",
+        "title": "Communication",
+        "youtubeId": "1mIkDOfjd_I"
+      },
+      {
+        "objective": "4.8",
+        "objectiveTitle": "Scripting",
+        "title": "Scripting Languages",
+        "youtubeId": "nJKUP1twjbY"
+      },
+      {
+        "objective": "4.8",
+        "objectiveTitle": "Scripting",
+        "title": "Scripting Use Cases",
+        "youtubeId": "YTi7jALWueg"
+      },
+      {
+        "objective": "4.9",
+        "objectiveTitle": "Remote Access",
+        "title": "Remote Access",
+        "youtubeId": "B-xa0hjmuAs"
+      },
+      {
+        "objective": "4.10",
+        "objectiveTitle": "Artificial Intelligence",
+        "title": "Managing AI",
+        "youtubeId": "oofb6ROU7LM"
+      }
+    ],
+    "220-1101": [
+      {
+        "objective": "0.1",
+        "objectiveTitle": "The 220-1101 and 220-1102 A+ Exams",
+        "title": "How to Pass Your 220-1101 and 220-1102 A+ Exams",
+        "youtubeId": "87t6P5ZHTP0"
+      },
+      {
+        "objective": "1.1",
+        "objectiveTitle": "Laptop Hardware",
+        "title": "Laptop Hardware",
+        "youtubeId": "y7oHZ1mi7e4"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Laptop Displays",
+        "title": "Laptop Displays",
+        "youtubeId": "sn4B3zANQug"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "Mobile Device Configuration",
+        "title": "Connecting Mobile Devices",
+        "youtubeId": "d1zHPrQPOoc"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "Mobile Device Configuration",
+        "title": "Mobile Device Accessories",
+        "youtubeId": "7730jdd9eVU"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Mobile Device Connectivity",
+        "title": "Cellular Standards",
+        "youtubeId": "9dvxRTL_XOI"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Mobile Device Connectivity",
+        "title": "Mobile Device Connectivity",
+        "youtubeId": "4JLa-APEyl8"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Mobile Device Connectivity",
+        "title": "Mobile Device Configurations",
+        "youtubeId": "O8Ya1FQe4Q4"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Ports and Protocols",
+        "title": "Introduction to IP",
+        "youtubeId": "YIaF4cJRB4g"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Ports and Protocols",
+        "title": "Common Network Ports",
+        "youtubeId": "dh8h-4u7Wak"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Network Devices",
+        "title": "Network Devices",
+        "youtubeId": "1cS5JPULDdY"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Network Devices",
+        "title": "Software Defined Networking",
+        "youtubeId": "wNiDqwCoojI"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Wireless Networks",
+        "title": "Wireless Network Standards",
+        "youtubeId": "-8S9ocPswCE"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Wireless Networks",
+        "title": "Wireless Network Technologies",
+        "youtubeId": "6iymm-Cb-wY"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Network Services",
+        "title": "Network Services",
+        "youtubeId": "nuJamkM4RsM"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Network Configurations",
+        "title": "IPv4 and IPv6",
+        "youtubeId": "MRGBYFNCYs8"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Network Configurations",
+        "title": "Assigning IP Addresses",
+        "youtubeId": "Au33jXVaGWM"
+      },
+      {
+        "objective": "2.6",
+        "objectiveTitle": "Network Connections",
+        "title": "DNS Configuration",
+        "youtubeId": "mWrtfco4dRs"
+      },
+      {
+        "objective": "2.6",
+        "objectiveTitle": "Network Connections",
+        "title": "DHCP Configuration",
+        "youtubeId": "wtEx-NrqJ7I"
+      },
+      {
+        "objective": "2.6",
+        "objectiveTitle": "Network Connections",
+        "title": "VLANs and VPNs",
+        "youtubeId": "be4gthXgGac"
+      },
+      {
+        "objective": "2.7",
+        "objectiveTitle": "Internet Connections",
+        "title": "Internet Connection Types",
+        "youtubeId": "kQrVg5mb-iU"
+      },
+      {
+        "objective": "2.7",
+        "objectiveTitle": "Internet Connections",
+        "title": "Network Types",
+        "youtubeId": "lYIYcP4DSp8"
+      },
+      {
+        "objective": "2.8",
+        "objectiveTitle": "Network Tools",
+        "title": "Network Tools",
+        "youtubeId": "KXHoBiZUqwo"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "Network Cables",
+        "youtubeId": "WuEDefqgOhQ"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "Optical Fiber",
+        "youtubeId": "YvOlC-f0CBo"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "568A and 568B Colors",
+        "youtubeId": "H1GrQM5tcvg"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "Peripheral Cables",
+        "youtubeId": "1zO6POiVTsc"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "Video Cables",
+        "youtubeId": "Psdz9PHpsek"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "SATA Device Cables",
+        "youtubeId": "2-oU3qKY04U"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "SCSI Device Cables",
+        "youtubeId": "0OiLp1_USJE"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "PATA Device Cables",
+        "youtubeId": "sOb4ur5EbTY"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "Adapters and Converters",
+        "youtubeId": "W7ZTwKwwkhM"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "Copper Connectors",
+        "youtubeId": "OxZelrRpV7U"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Cables and Adapters",
+        "title": "Fiber Connectors",
+        "youtubeId": "Oi2IHkAvHP8"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Memory",
+        "title": "An Overview of Memory",
+        "youtubeId": "DjSC2J7hvH4"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Memory",
+        "title": "Memory Technologies",
+        "youtubeId": "W7sIU8UoTpA"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Storage Devices",
+        "title": "Storage Devices",
+        "youtubeId": "I0cJLL3I_-k"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Storage Devices",
+        "title": "RAID",
+        "youtubeId": "A_UXW9lUCxY"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "Motherboard Form Factors",
+        "youtubeId": "BpKw2u_aDzo"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "Motherboard Expansion Slots",
+        "youtubeId": "I3lYMLvD_fI"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "Motherboard Connectors",
+        "youtubeId": "qQPdgfGcc_Y"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "Motherboard Compatibility",
+        "youtubeId": "ehcAgqcdIPA"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "The BIOS",
+        "youtubeId": "jSAJQiTOIPk"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "BIOS Settings",
+        "youtubeId": "-tJPH2im4fI"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "CPU Features",
+        "youtubeId": "jPvv-wZXpgo"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "Expansion Cards",
+        "youtubeId": "nhNlrB8yiSU"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Motherboards",
+        "title": "Cooling",
+        "youtubeId": "xXTadDEf1F0"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Power",
+        "title": "Computer Power",
+        "youtubeId": "LrWO7dfvEoY"
+      },
+      {
+        "objective": "3.6",
+        "objectiveTitle": "Multifunction Devices",
+        "title": "Multifunction Devices",
+        "youtubeId": "DLeKJN6dhPI"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "Laser Printers",
+        "youtubeId": "PoWQFd8GKtc"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "Laser Printer Maintenance",
+        "youtubeId": "ZFgv-oXQjvA"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "Inkjet Printers",
+        "youtubeId": "lbRnoUzGxNA"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "Inkjet Printer Maintenance",
+        "youtubeId": "YoE4Ord0-R4"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "Thermal Printers",
+        "youtubeId": "FXHAjbjWm0s"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "Thermal Printer Maintenance",
+        "youtubeId": "zlv8PA8OFAE"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "Impact Printers",
+        "youtubeId": "YjxWaXioRfE"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "Impact Printer Maintenance",
+        "youtubeId": "brJA57I7M8A"
+      },
+      {
+        "objective": "3.7",
+        "objectiveTitle": "Printers",
+        "title": "3D Printers",
+        "youtubeId": "IoZoLWLCBfc"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Cloud Computing",
+        "title": "Cloud Models",
+        "youtubeId": "YdYZvGBCaJQ"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Cloud Computing",
+        "title": "Cloud Characteristics",
+        "youtubeId": "Z5SIDA2T53M"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Client-side Virtualization",
+        "title": "Client-side Virtualization",
+        "youtubeId": "c1mp7HOZ3js"
+      },
+      {
+        "objective": "5.1",
+        "objectiveTitle": "Troubleshooting",
+        "title": "How to Troubleshoot",
+        "youtubeId": "_MhEZbyHbyk"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Troubleshooting Computer Hardware",
+        "title": "Troubleshooting Common Hardware Problems",
+        "youtubeId": "L2E7vpj3Iq8"
+      },
+      {
+        "objective": "5.3",
+        "objectiveTitle": "Troubleshooting Storage",
+        "title": "Troubleshooting Storage Devices",
+        "youtubeId": "rufAfK_PDfA"
+      },
+      {
+        "objective": "5.4",
+        "objectiveTitle": "Troubleshooting Displays",
+        "title": "Troubleshooting Video and Display Issues",
+        "youtubeId": "Kv-yNCDEbpk"
+      },
+      {
+        "objective": "5.5",
+        "objectiveTitle": "Troubleshooting Mobile Devices",
+        "title": "Troubleshooting Mobile Devices",
+        "youtubeId": "oRdHD3wtpWA"
+      },
+      {
+        "objective": "5.6",
+        "objectiveTitle": "Troubleshooting Printers",
+        "title": "Troubleshooting Printers",
+        "youtubeId": "OQmVLHgp56o"
+      },
+      {
+        "objective": "5.7",
+        "objectiveTitle": "Troubleshooting Networks",
+        "title": "Troubleshooting Networks",
+        "youtubeId": "6Y3v6Z85O-4"
+      }
+    ],
+    "220-1102": [
+      {
+        "objective": "1.1",
+        "objectiveTitle": "Microsoft Windows",
+        "title": "An Overview of Windows",
+        "youtubeId": "3MHDU4kFChU"
+      },
+      {
+        "objective": "1.1",
+        "objectiveTitle": "Microsoft Windows",
+        "title": "Windows Features",
+        "youtubeId": "bnEKY6UJfKc"
+      },
+      {
+        "objective": "1.1",
+        "objectiveTitle": "Microsoft Windows",
+        "title": "Windows Upgrades",
+        "youtubeId": "q_9lO30cHvU"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Windows Commands",
+        "title": "Windows Command Line Tools",
+        "youtubeId": "Df2rx7b2tMY"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Windows Commands",
+        "title": "The Windows Network Command Line",
+        "youtubeId": "Zo5s_wxSN10"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "The Windows OS",
+        "title": "Task Manager",
+        "youtubeId": "MgDXCTp6s2g"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "The Windows OS",
+        "title": "The Microsoft Management Console",
+        "youtubeId": "vmMhZLuD5cQ"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "The Windows OS",
+        "title": "Additional Windows Tools",
+        "youtubeId": "BG3QDzXIOjE"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "The Windows Control Panel",
+        "title": "The Windows Control Panel",
+        "youtubeId": "zLqF5zR2tQ4"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "Windows Settings",
+        "title": "Windows Settings",
+        "youtubeId": "ytuB9qButaU"
+      },
+      {
+        "objective": "1.6",
+        "objectiveTitle": "Windows Networking",
+        "title": "Windows Network Technologies",
+        "youtubeId": "Ycmmzyvor-c"
+      },
+      {
+        "objective": "1.6",
+        "objectiveTitle": "Windows Networking",
+        "title": "Configuring Windows Firewall",
+        "youtubeId": "b5YODEKsOrA"
+      },
+      {
+        "objective": "1.6",
+        "objectiveTitle": "Windows Networking",
+        "title": "Windows IP Address Configuration",
+        "youtubeId": "HK5cViQTnp0"
+      },
+      {
+        "objective": "1.6",
+        "objectiveTitle": "Windows Networking",
+        "title": "Windows Network Connections",
+        "youtubeId": "KvMKqKMeKdY"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "Application Installation and Configuration",
+        "title": "Installing Applications",
+        "youtubeId": "mHQVQ10ndBw"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "Operating System Types",
+        "title": "Operating Systems Overview",
+        "youtubeId": "KrbhX7sRLXg"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "Operating System Types",
+        "title": "File Systems",
+        "youtubeId": "9nsdKvBoRCY"
+      },
+      {
+        "objective": "1.9",
+        "objectiveTitle": "Installing Operating Systems",
+        "title": "Installing Operating Systems",
+        "youtubeId": "djqrTRA9v0E"
+      },
+      {
+        "objective": "1.9",
+        "objectiveTitle": "Installing Operating Systems",
+        "title": "Upgrading Windows",
+        "youtubeId": "dnJTekWs6B0"
+      },
+      {
+        "objective": "1.10",
+        "objectiveTitle": "macOS",
+        "title": "macOS Overview",
+        "youtubeId": "0tW2_Ut0vNE"
+      },
+      {
+        "objective": "1.10",
+        "objectiveTitle": "macOS",
+        "title": "macOS System Preferences",
+        "youtubeId": "jkUAVvW8Ts4"
+      },
+      {
+        "objective": "1.10",
+        "objectiveTitle": "macOS",
+        "title": "macOS Features",
+        "youtubeId": "dZ98mItvVaQ"
+      },
+      {
+        "objective": "1.11",
+        "objectiveTitle": "Linux",
+        "title": "Linux Commands",
+        "youtubeId": "wqfdU4hngxw"
+      },
+      {
+        "objective": "1.11",
+        "objectiveTitle": "Linux",
+        "title": "Linux Features",
+        "youtubeId": "Y6He6KA120Y"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Security Measures",
+        "title": "Physical Security",
+        "youtubeId": "JDAPsidvwNc"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Security Measures",
+        "title": "Physical Security for Staff",
+        "youtubeId": "99JnbSy10AI"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Security Measures",
+        "title": "Logical Security",
+        "youtubeId": "VGB0u-TnO6g"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Security Measures",
+        "title": "Active Directory",
+        "youtubeId": "VLWt0-8BOV4"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Wireless Security",
+        "title": "Wireless Encryption",
+        "youtubeId": "TVyiJlq1uY8"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Wireless Security",
+        "title": "Authentication Methods",
+        "youtubeId": "-cCXBvr27ww"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Malware",
+        "title": "Malware",
+        "youtubeId": "dYjbr0YA8MU"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Malware",
+        "title": "Anti-Malware Tools",
+        "youtubeId": "pmeGOEPLJnQ"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "Social Engineering",
+        "youtubeId": "rXzqZ1eehH8"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "Denial of Service",
+        "youtubeId": "LmCm_BlSyWU"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "Zero-Day Attacks",
+        "youtubeId": "2bGSlWeHkQ0"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "On-Path Attacks",
+        "youtubeId": "AKujr1etOFE"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "Password Attacks",
+        "youtubeId": "6EjUk1dWSBI"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "Insider Threats",
+        "youtubeId": "AbdWQCDNbnU"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "SQL Injection",
+        "youtubeId": "H0IN5Ok7tZk"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "Cross-Site Scripting",
+        "youtubeId": "Cut0mTPBrjE"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Social Engineering",
+        "title": "Security Vulnerabilities",
+        "youtubeId": "oRhoozzSViU"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Windows Security",
+        "title": "Defender Antivirus",
+        "youtubeId": "0oqzRA65eF0"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Windows Security",
+        "title": "Windows Firewall",
+        "youtubeId": "_z_UG6iYAzE"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Windows Security",
+        "title": "Windows Security Settings",
+        "youtubeId": "E5MBSA5ZMmA"
+      },
+      {
+        "objective": "2.6",
+        "objectiveTitle": "Security Best Practices",
+        "title": "Security Best Practices",
+        "youtubeId": "d9bUZGvcTK8"
+      },
+      {
+        "objective": "2.7",
+        "objectiveTitle": "Mobile Device Security",
+        "title": "Mobile Device Security",
+        "youtubeId": "bOpMpBj1ipA"
+      },
+      {
+        "objective": "2.8",
+        "objectiveTitle": "Data Destruction",
+        "title": "Data Destruction",
+        "youtubeId": "BsFLQxG0310"
+      },
+      {
+        "objective": "2.9",
+        "objectiveTitle": "SOHO Networks",
+        "title": "Securing a SOHO Network",
+        "youtubeId": "6g5xJm2-7rs"
+      },
+      {
+        "objective": "2.10",
+        "objectiveTitle": "Browser Security",
+        "title": "Browser Security",
+        "youtubeId": "pbEAxGjIIuw"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Troubleshooting Windows",
+        "title": "Troubleshooting Windows",
+        "youtubeId": "WJOV5QjCiUU"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Troubleshooting Windows",
+        "title": "Troubleshooting Solutions",
+        "youtubeId": "v9Z1zcYqsRw"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Troubleshooting Security",
+        "title": "Troubleshooting Security Issues",
+        "youtubeId": "6Nk-G6a19MU"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Malware Removal",
+        "title": "Removing Malware",
+        "youtubeId": "UeWL115wc9g"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Troubleshooting Mobile Devices",
+        "title": "Troubleshooting Mobile Devices",
+        "youtubeId": "y_QI34OYsb8"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Troubleshooting Mobile Applications",
+        "title": "Troubleshooting Mobile Device Security",
+        "youtubeId": "UOGZbq4t_g8"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Documentation and Support Systems",
+        "title": "Ticketing Systems",
+        "youtubeId": "0P-9PYVpQK4"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Documentation and Support Systems",
+        "title": "Asset Management",
+        "youtubeId": "mvGTmFKmrPU"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Documentation and Support Systems",
+        "title": "Document Types",
+        "youtubeId": "OSwWQxkY0Ec"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Change Management",
+        "title": "Change Management",
+        "youtubeId": "Ru77iZxuElA"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Backup and Recovery",
+        "title": "Managing Backups",
+        "youtubeId": "7rM-4TTHymM"
+      },
+      {
+        "objective": "4.4",
+        "objectiveTitle": "Safety Procedures",
+        "title": "Managing Electrostatic Discharge",
+        "youtubeId": "zmC9kl9Zx-Y"
+      },
+      {
+        "objective": "4.4",
+        "objectiveTitle": "Safety Procedures",
+        "title": "Safety Procedures",
+        "youtubeId": "j3UBXLgKn5M"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Environmental Impacts",
+        "title": "Environmental Impacts",
+        "youtubeId": "ipJ3kCZ6Koo"
+      },
+      {
+        "objective": "4.6",
+        "objectiveTitle": "Privacy and Policies",
+        "title": "Privacy, Licensing, and Policies",
+        "youtubeId": "32bLpIymzu4"
+      },
+      {
+        "objective": "4.7",
+        "objectiveTitle": "Communication and Professionalism",
+        "title": "Communication",
+        "youtubeId": "HuowxMJITOk"
+      },
+      {
+        "objective": "4.7",
+        "objectiveTitle": "Communication and Professionalism",
+        "title": "Professionalism",
+        "youtubeId": "GSN7NgxKw_0"
+      },
+      {
+        "objective": "4.8",
+        "objectiveTitle": "Scripting",
+        "title": "Scripting Languages",
+        "youtubeId": "yFWKYs_5DBg"
+      },
+      {
+        "objective": "4.8",
+        "objectiveTitle": "Scripting",
+        "title": "Scripting Use Cases",
+        "youtubeId": "VuZyYMZLrbU"
+      },
+      {
+        "objective": "4.9",
+        "objectiveTitle": "Remote Access",
+        "title": "Remote Access",
+        "youtubeId": "bx5Zd6Dx4so"
+      }
+    ],
+    "N10-009": [
+      {
+        "objective": "0.1",
+        "objectiveTitle": "Introduction",
+        "title": "How to Pass Your N10-009 Network+ Exam",
+        "youtubeId": "k7IOn3TiUc8"
+      },
+      {
+        "objective": "1.1",
+        "objectiveTitle": "The OSI Model",
+        "title": "Understanding the OSI Model",
+        "youtubeId": "AYgXr1dynKU"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Network Appliances and Applications",
+        "title": "Networking Devices",
+        "youtubeId": "iqjj4ZSPV08"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Network Appliances and Applications",
+        "title": "Networking Functions",
+        "youtubeId": "9uDpWfMbAdQ"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "The Cloud",
+        "title": "Designing the Cloud",
+        "youtubeId": "HzF7sg6Nx0c"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "The Cloud",
+        "title": "Cloud Models",
+        "youtubeId": "wI2x6eGF1Yg"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Ports and Protocols",
+        "title": "Introduction to IP",
+        "youtubeId": "ueth6WvFVMU"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Ports and Protocols",
+        "title": "Common Ports",
+        "youtubeId": "jX1pobYmZdE"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Ports and Protocols",
+        "title": "Other Useful Protocols",
+        "youtubeId": "5BahWbszVAY"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Ports and Protocols",
+        "title": "Network Communication",
+        "youtubeId": "9Vx-awO6qfc"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "Transmission Media",
+        "title": "Wireless Networking",
+        "youtubeId": "NeTwL-040ds"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "Transmission Media",
+        "title": "Ethernet Standards",
+        "youtubeId": "BxpRuARS56g"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "Transmission Media",
+        "title": "Optical Fiber",
+        "youtubeId": "qLsNZSaj35E"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "Transmission Media",
+        "title": "Copper Cabling",
+        "youtubeId": "zoefzxHIfPc"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "Transmission Media",
+        "title": "Network Transceivers",
+        "youtubeId": "0aMmwkiuT0o"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "Transmission Media",
+        "title": "Fiber Connectors",
+        "youtubeId": "PNoqhs5QvFw"
+      },
+      {
+        "objective": "1.5",
+        "objectiveTitle": "Transmission Media",
+        "title": "Copper Connectors",
+        "youtubeId": "Ca6rzoQm15w"
+      },
+      {
+        "objective": "1.6",
+        "objectiveTitle": "Network Topologies",
+        "title": "Network Topologies",
+        "youtubeId": "3ARTjvpZCoQ"
+      },
+      {
+        "objective": "1.6",
+        "objectiveTitle": "Network Topologies",
+        "title": "Network Architectures",
+        "youtubeId": "vVEL1LokboE"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "IPv4 Addressing",
+        "title": "Binary Math",
+        "youtubeId": "94dcHJfEAIo"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "IPv4 Addressing",
+        "title": "IPv4 Addressing",
+        "youtubeId": "JNNcyZ_VE2A"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "IPv4 Addressing",
+        "title": "Classful Subnetting",
+        "youtubeId": "XVIOtj-Z9m0"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "IPv4 Addressing",
+        "title": "IPv4 Subnet Masks",
+        "youtubeId": "p5NJ5Jt6oJo"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "IPv4 Addressing",
+        "title": "Calculating IPv4 Subnets and Hosts",
+        "youtubeId": "cYQOMifDlKI"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "IPv4 Addressing",
+        "title": "Magic Number Subnetting",
+        "youtubeId": "P1ROXMLjL04"
+      },
+      {
+        "objective": "1.7",
+        "objectiveTitle": "IPv4 Addressing",
+        "title": "Seven Second Subnetting",
+        "youtubeId": "I3LBYMXBhus"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "Network Environments",
+        "title": "Software Defined Networking",
+        "youtubeId": "A6tPNGEfOzc"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "Network Environments",
+        "title": "Virtual Extensible LAN",
+        "youtubeId": "eBhqN6d6lRU"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "Network Environments",
+        "title": "Zero Trust",
+        "youtubeId": "jlMwWL4yalM"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "Network Environments",
+        "title": "Infrastructure as Code",
+        "youtubeId": "n6jIaKWixF4"
+      },
+      {
+        "objective": "1.8",
+        "objectiveTitle": "Network Environments",
+        "title": "IPv6 Addressing",
+        "youtubeId": "CpLznUxkzg8"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Routing Technologies",
+        "title": "Static Routing",
+        "youtubeId": "23a6_qexTvs"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Routing Technologies",
+        "title": "Dynamic Routing",
+        "youtubeId": "YRZxshxI1xs"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Routing Technologies",
+        "title": "Routing Technologies",
+        "youtubeId": "hU9bbmFhKxk"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Routing Technologies",
+        "title": "Network Address Translation",
+        "youtubeId": "UILwCNOC5EI"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Switching Technologies",
+        "title": "VLANs and Trunking",
+        "youtubeId": "ATbzbST_OIw"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Switching Technologies",
+        "title": "Interface Configurations",
+        "youtubeId": "dno_MRp57UQ"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Switching Technologies",
+        "title": "Spanning Tree Protocol",
+        "youtubeId": "Jm0BOz1Ur28"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Wireless Devices",
+        "title": "Wireless Technologies",
+        "youtubeId": "_VwpcLiBkAQ"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Wireless Devices",
+        "title": "Wireless Networking",
+        "youtubeId": "YEDutqG4C4U"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Wireless Devices",
+        "title": "Network Types",
+        "youtubeId": "8ExS_LYAe-M"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Wireless Devices",
+        "title": "Wireless Encryption",
+        "youtubeId": "YNcobcHXnnY"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Physical Installations",
+        "title": "Installing Networks",
+        "youtubeId": "7NLsuBIvVVA"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Physical Installations",
+        "title": "Power",
+        "youtubeId": "Ok0XpAzwCVQ"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Physical Installations",
+        "title": "Environmental Factors",
+        "youtubeId": "v7AIXZi7pyA"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Processes and Procedures",
+        "title": "Network Documentation",
+        "youtubeId": "CEZyq-fBn3w"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Processes and Procedures",
+        "title": "Life Cycle Management",
+        "youtubeId": "E8423-hdsHg"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Processes and Procedures",
+        "title": "Configuration Management",
+        "youtubeId": "cbHcjzlLjuc"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Network Monitoring",
+        "title": "SNMP",
+        "youtubeId": "We5MkaEJOs0"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Network Monitoring",
+        "title": "Logs and Monitoring",
+        "youtubeId": "ieqSi5Aicxc"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Network Monitoring",
+        "title": "Network Solutions",
+        "youtubeId": "zIX_SzezCi0"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Disaster Recovery",
+        "title": "Disaster Recovery",
+        "youtubeId": "NaXMohP4-vU"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Disaster Recovery",
+        "title": "Network Redundancy",
+        "youtubeId": "dsvNPjK0ihM"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "IP Services",
+        "title": "DHCP",
+        "youtubeId": "b7fiXM3vO18"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "IP Services",
+        "title": "Configuring DHCP",
+        "youtubeId": "Zu70w3YTtpg"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "IP Services",
+        "title": "IPv6 and SLAAC",
+        "youtubeId": "A6WVj82by3Y"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "IP Services",
+        "title": "An Overview of DNS",
+        "youtubeId": "S4s3vgm4h84"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "IP Services",
+        "title": "DNS Records",
+        "youtubeId": "qAyVND44jaE"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "IP Services",
+        "title": "Time Protocols",
+        "youtubeId": "9MwHexC3Fkc"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Network Access",
+        "title": "VPNs",
+        "youtubeId": "tm7i0zEitPQ"
+      },
+      {
+        "objective": "3.5",
+        "objectiveTitle": "Network Access",
+        "title": "Remote Access",
+        "youtubeId": "QbEDRTjcom4"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Network Security Concepts",
+        "title": "Security Concepts",
+        "youtubeId": "51W4Fhds7DQ"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Network Security Concepts",
+        "title": "Authentication",
+        "youtubeId": "enyRd-8m8SI"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Network Security Concepts",
+        "title": "Security Technologies",
+        "youtubeId": "qIQQKCv6P_s"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Network Security Concepts",
+        "title": "Regulatory Compliance",
+        "youtubeId": "5KjXu7SvU6E"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Network Security Concepts",
+        "title": "Segmentation Enforcement",
+        "youtubeId": "DsOzQLX5cg4"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Attack Types",
+        "title": "Denial of Service",
+        "youtubeId": "x8dIr6JYkjA"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Attack Types",
+        "title": "VLAN Hopping",
+        "youtubeId": "hcaGiWteVTM"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Attack Types",
+        "title": "MAC Flooding",
+        "youtubeId": "ttLNYwt-aq0"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Attack Types",
+        "title": "ARP and DNS Poisoning",
+        "youtubeId": "2QijB5GtNE4"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Attack Types",
+        "title": "Rogue Services",
+        "youtubeId": "6AcRzyPuOL8"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Attack Types",
+        "title": "Social Engineering",
+        "youtubeId": "sF0uBtavItI"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Attack Types",
+        "title": "Malware",
+        "youtubeId": "rnfViZdGfmA"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Network Security Features",
+        "title": "Device Security",
+        "youtubeId": "TZUh1qF6ypI"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Network Security Features",
+        "title": "Security Rules",
+        "youtubeId": "ORRcLSS9_Ps"
+      },
+      {
+        "objective": "5.1",
+        "objectiveTitle": "Troubleshooting",
+        "title": "Network Troubleshooting Methodology",
+        "youtubeId": "dovuPm3dGhc"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Physical Issues",
+        "title": "Cable Issues",
+        "youtubeId": "L6P6ovTEPvU"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Physical Issues",
+        "title": "Interface Issues",
+        "youtubeId": "7b4RkdITO4Q"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Physical Issues",
+        "title": "Hardware Issues",
+        "youtubeId": "_IeIUxDe1fo"
+      },
+      {
+        "objective": "5.3",
+        "objectiveTitle": "Troubleshooting Network Services",
+        "title": "Switching Issues",
+        "youtubeId": "rUONzfO11m8"
+      },
+      {
+        "objective": "5.3",
+        "objectiveTitle": "Troubleshooting Network Services",
+        "title": "Routing and IP Issues",
+        "youtubeId": "pbOi48USeVw"
+      },
+      {
+        "objective": "5.4",
+        "objectiveTitle": "Performance Issues",
+        "title": "Performance Issues",
+        "youtubeId": "FVxENIjdAJk"
+      },
+      {
+        "objective": "5.4",
+        "objectiveTitle": "Performance Issues",
+        "title": "Wireless Issues",
+        "youtubeId": "UO3G_OJhBS4"
+      },
+      {
+        "objective": "5.5",
+        "objectiveTitle": "Tools and Protocols",
+        "title": "Software Tools",
+        "youtubeId": "b81_GeoN12I"
+      },
+      {
+        "objective": "5.5",
+        "objectiveTitle": "Tools and Protocols",
+        "title": "Command Line Tools",
+        "youtubeId": "iYojIK1173k"
+      },
+      {
+        "objective": "5.5",
+        "objectiveTitle": "Tools and Protocols",
+        "title": "Hardware Tools",
+        "youtubeId": "ytcAqNxkI9I"
+      },
+      {
+        "objective": "5.5",
+        "objectiveTitle": "Tools and Protocols",
+        "title": "Basic Network Device Commands",
+        "youtubeId": "3-KakmVmEpo"
+      }
+    ],
+    "SY0-701": [
+      {
+        "objective": "0.1",
+        "objectiveTitle": "Introduction",
+        "title": "How to Pass Your SY0-701 Security+ Exam",
+        "youtubeId": "KiEptGbnEBc"
+      },
+      {
+        "objective": "1.1",
+        "objectiveTitle": "Security Controls",
+        "title": "Security Controls",
+        "youtubeId": "STM3EUvL7wg"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Security Concepts",
+        "title": "The CIA Triad",
+        "youtubeId": "SBcDGb9l6yo"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Security Concepts",
+        "title": "Non-repudiation",
+        "youtubeId": "XxnCxPEllMg"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Security Concepts",
+        "title": "Authentication, Authorization, and Accounting",
+        "youtubeId": "AhaZtj5P2a8"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Security Concepts",
+        "title": "Gap Analysis",
+        "youtubeId": "cuTVyyS5C7M"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Security Concepts",
+        "title": "Zero Trust",
+        "youtubeId": "zC_Pndpg8-c"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Security Concepts",
+        "title": "Physical Security",
+        "youtubeId": "YtT8q2mUM9c"
+      },
+      {
+        "objective": "1.2",
+        "objectiveTitle": "Security Concepts",
+        "title": "Deception and Disruption",
+        "youtubeId": "X_qfMVty4ts"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "Change Management",
+        "title": "Change Management",
+        "youtubeId": "48wRbMdHFVI"
+      },
+      {
+        "objective": "1.3",
+        "objectiveTitle": "Change Management",
+        "title": "Technical Change Management",
+        "youtubeId": "H9TYNjcpl-0"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Cryptographic Solutions",
+        "title": "Public Key Infrastructure",
+        "youtubeId": "xHAMEF7-inQ"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Cryptographic Solutions",
+        "title": "Encrypting Data",
+        "youtubeId": "jpsc4c7lntw"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Cryptographic Solutions",
+        "title": "Key Exchange",
+        "youtubeId": "U6BWn81P5Ec"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Cryptographic Solutions",
+        "title": "Encryption Technologies",
+        "youtubeId": "u61J0xR_XPU"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Cryptographic Solutions",
+        "title": "Obfuscation",
+        "youtubeId": "LfuTMzZke4g"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Cryptographic Solutions",
+        "title": "Hashing and Digital Signatures",
+        "youtubeId": "EcGmQjl6XEo"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Cryptographic Solutions",
+        "title": "Blockchain Technology",
+        "youtubeId": "-wqU_2ToP1M"
+      },
+      {
+        "objective": "1.4",
+        "objectiveTitle": "Cryptographic Solutions",
+        "title": "Certificates",
+        "youtubeId": "cLa94BZH_9s"
+      },
+      {
+        "objective": "2.1",
+        "objectiveTitle": "Threat Actors",
+        "title": "Threat Actors",
+        "youtubeId": "6xUH0t6ugIM"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Threat Vectors and Attack Surfaces",
+        "title": "Common Threat Vectors",
+        "youtubeId": "4lAbGpTDZ18"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Threat Vectors and Attack Surfaces",
+        "title": "Phishing",
+        "youtubeId": "9SD6DRCKZFU"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Threat Vectors and Attack Surfaces",
+        "title": "Impersonation",
+        "youtubeId": "X3yoNAVuKwA"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Threat Vectors and Attack Surfaces",
+        "title": "Watering Hole Attacks",
+        "youtubeId": "z413PV6l_Ys"
+      },
+      {
+        "objective": "2.2",
+        "objectiveTitle": "Threat Vectors and Attack Surfaces",
+        "title": "Other Social Engineering Attacks",
+        "youtubeId": "akoDmeV3LQo"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Memory Injections",
+        "youtubeId": "kBcTczu8FsM"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Buffer Overflows",
+        "youtubeId": "0-qeeI5jTqU"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Race Conditions",
+        "youtubeId": "MKptc1lPSw8"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Malicious Updates",
+        "youtubeId": "KbtUrdBy9Yo"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Operating System Vulnerabilities",
+        "youtubeId": "narir8qpGq8"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "SQL Injection",
+        "youtubeId": "qFUOLkEk8AQ"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Cross-site Scripting",
+        "youtubeId": "PKgw0CLZIhE"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Hardware Vulnerabilities",
+        "youtubeId": "TaTaEvqjjDM"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Virtualization Vulnerabilities",
+        "youtubeId": "t2JrPrzRDLA"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Cloud-specific Vulnerabilities",
+        "youtubeId": "V2DCYO-sWRQ"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Supply Chain Vulnerabilities",
+        "youtubeId": "WqvCJLpwExY"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Misconfiguration Vulnerabilities",
+        "youtubeId": "NBKzlUqzVmE"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Mobile Device Vulnerabilities",
+        "youtubeId": "DRfAwwdzYpU"
+      },
+      {
+        "objective": "2.3",
+        "objectiveTitle": "Types of Vulnerabilities",
+        "title": "Zero-day Vulnerabilities",
+        "youtubeId": "FDFxGLnZtoY"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "An Overview of Malware",
+        "youtubeId": "-eZs8wjjGGE"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Viruses and Worms",
+        "youtubeId": "Su8ANmAoerU"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Spyware and Bloatware",
+        "youtubeId": "-VmI3xFJw78"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Other Malware Types",
+        "youtubeId": "nu27ovJ5rqw"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Physical Attacks",
+        "youtubeId": "oIpOuTX2HRs"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Denial of Service",
+        "youtubeId": "Z7OntvK--PQ"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "DNS Attacks",
+        "youtubeId": "BoxeL5ybOXI"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Wireless Attacks",
+        "youtubeId": "tSLqrKhUvts"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "On-path Attacks",
+        "youtubeId": "M_Af6_8JTuo"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Replay Attacks",
+        "youtubeId": "ai6qS13gKRo"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Malicious Code",
+        "youtubeId": "xDhUBQ_lnUA"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Application Attacks",
+        "youtubeId": "yRSqIGjeb7s"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Cryptographic Attacks",
+        "youtubeId": "7aJaEQy6Yoc"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Password Attacks",
+        "youtubeId": "-ZfbifHwEVE"
+      },
+      {
+        "objective": "2.4",
+        "objectiveTitle": "Indicators of Malicious Activity",
+        "title": "Indicators of Compromise",
+        "youtubeId": "x72hG9GvkaQ"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Mitigation Techniques",
+        "title": "Segmentation and Access Control",
+        "youtubeId": "yDeDGCh_PDs"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Mitigation Techniques",
+        "title": "Mitigation Techniques",
+        "youtubeId": "Fc8ZJfmapbI"
+      },
+      {
+        "objective": "2.5",
+        "objectiveTitle": "Mitigation Techniques",
+        "title": "Hardening Techniques",
+        "youtubeId": "wXoC46Qr_9Q"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Architecture Models",
+        "title": "Cloud Infrastructures",
+        "youtubeId": "8qpQ8Q6xxiU"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Architecture Models",
+        "title": "Network Infrastructure Concepts",
+        "youtubeId": "jd001Hj7XWM"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Architecture Models",
+        "title": "Other Infrastructure Concepts",
+        "youtubeId": "HDiNPPrGhzE"
+      },
+      {
+        "objective": "3.1",
+        "objectiveTitle": "Architecture Models",
+        "title": "Infrastructure Considerations",
+        "youtubeId": "Ap3Z_0ZdqpQ"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Applying Security Principles",
+        "title": "Secure Infrastructures",
+        "youtubeId": "l64La1xYXL4"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Applying Security Principles",
+        "title": "Intrusion Prevention",
+        "youtubeId": "7QuYupuic3Q"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Applying Security Principles",
+        "title": "Network Appliances",
+        "youtubeId": "WlOslEy3ztg"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Applying Security Principles",
+        "title": "Port Security",
+        "youtubeId": "QhLQ6J4satw"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Applying Security Principles",
+        "title": "Firewall Types",
+        "youtubeId": "mq1HRM-zGtQ"
+      },
+      {
+        "objective": "3.2",
+        "objectiveTitle": "Applying Security Principles",
+        "title": "Secure Communication",
+        "youtubeId": "uU3e_ntg-3g"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Protecting Data",
+        "title": "Data Types and Classifications",
+        "youtubeId": "R0W0_gZCVzk"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Protecting Data",
+        "title": "States of Data",
+        "youtubeId": "71RQaYQ4QSw"
+      },
+      {
+        "objective": "3.3",
+        "objectiveTitle": "Protecting Data",
+        "title": "Protecting Data",
+        "youtubeId": "leX_Qa7wqB4"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Resiliency and Recovery",
+        "title": "Resiliency",
+        "youtubeId": "sb0dRaQbuBA"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Resiliency and Recovery",
+        "title": "Capacity Planning",
+        "youtubeId": "WGlT6-gNwqY"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Resiliency and Recovery",
+        "title": "Recovery Testing",
+        "youtubeId": "IhT7Odu4xHc"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Resiliency and Recovery",
+        "title": "Backups",
+        "youtubeId": "8mGSwRScqIM"
+      },
+      {
+        "objective": "3.4",
+        "objectiveTitle": "Resiliency and Recovery",
+        "title": "Power Resiliency",
+        "youtubeId": "-EY45MimSBM"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Security Techniques",
+        "title": "Secure Baselines",
+        "youtubeId": "BWPJD9Eb9iE"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Security Techniques",
+        "title": "Hardening Targets",
+        "youtubeId": "YQKbs0ug0XQ"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Security Techniques",
+        "title": "Securing Wireless and Mobile",
+        "youtubeId": "iAR6SgvtezY"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Security Techniques",
+        "title": "Wireless Security Settings",
+        "youtubeId": "KaqKoKNEKnE"
+      },
+      {
+        "objective": "4.1",
+        "objectiveTitle": "Security Techniques",
+        "title": "Application Security",
+        "youtubeId": "fFvXy3WkLpA"
+      },
+      {
+        "objective": "4.2",
+        "objectiveTitle": "Asset Management",
+        "title": "Asset Management",
+        "youtubeId": "BJ2UMB4a04g"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Vulnerability Management",
+        "title": "Vulnerability Scanning",
+        "youtubeId": "9B0mtWk_AM0"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Vulnerability Management",
+        "title": "Threat Intelligence",
+        "youtubeId": "86fruE9jkKk"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Vulnerability Management",
+        "title": "Penetration Testing",
+        "youtubeId": "-LevHAzXgFs"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Vulnerability Management",
+        "title": "Analyzing Vulnerabilities",
+        "youtubeId": "eyVy1gKCuAU"
+      },
+      {
+        "objective": "4.3",
+        "objectiveTitle": "Vulnerability Management",
+        "title": "Vulnerability Remediation",
+        "youtubeId": "P9xakfmX70c"
+      },
+      {
+        "objective": "4.4",
+        "objectiveTitle": "Security Monitoring",
+        "title": "Security Monitoring",
+        "youtubeId": "np2WI_rM-Ok"
+      },
+      {
+        "objective": "4.4",
+        "objectiveTitle": "Security Monitoring",
+        "title": "Security Tools",
+        "youtubeId": "nNiNTviiacU"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Enterprise Security",
+        "title": "Firewalls",
+        "youtubeId": "VgNyh4HEqSU"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Enterprise Security",
+        "title": "Web Filtering",
+        "youtubeId": "I_c0D49uCwQ"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Enterprise Security",
+        "title": "Operating System Security",
+        "youtubeId": "4dpTyRM6BU8"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Enterprise Security",
+        "title": "Secure Protocols",
+        "youtubeId": "9NAKCyOtFH0"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Enterprise Security",
+        "title": "Email Security",
+        "youtubeId": "v6ht9efsnRI"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Enterprise Security",
+        "title": "Monitoring Data",
+        "youtubeId": "ZDJ-BLPLWq4"
+      },
+      {
+        "objective": "4.5",
+        "objectiveTitle": "Enterprise Security",
+        "title": "Endpoint Security",
+        "youtubeId": "83pCkSSj1IQ"
+      },
+      {
+        "objective": "4.6",
+        "objectiveTitle": "Identity and Access Management",
+        "title": "Identity and Access Management",
+        "youtubeId": "ZoOyyqhptik"
+      },
+      {
+        "objective": "4.6",
+        "objectiveTitle": "Identity and Access Management",
+        "title": "Access Controls",
+        "youtubeId": "9ANHcZwJfdQ"
+      },
+      {
+        "objective": "4.6",
+        "objectiveTitle": "Identity and Access Management",
+        "title": "Multifactor Authentication",
+        "youtubeId": "MpIzA4fNWew"
+      },
+      {
+        "objective": "4.6",
+        "objectiveTitle": "Identity and Access Management",
+        "title": "Password Security",
+        "youtubeId": "eMOe-PLBy1k"
+      },
+      {
+        "objective": "4.7",
+        "objectiveTitle": "Automation and Orchestration",
+        "title": "Scripting and Automation",
+        "youtubeId": "R9ojg881dLs"
+      },
+      {
+        "objective": "4.8",
+        "objectiveTitle": "Incident Response",
+        "title": "Incident Response",
+        "youtubeId": "X2UiMLxRdhE"
+      },
+      {
+        "objective": "4.8",
+        "objectiveTitle": "Incident Response",
+        "title": "Incident Planning",
+        "youtubeId": "CYFe16lCRMk"
+      },
+      {
+        "objective": "4.8",
+        "objectiveTitle": "Incident Response",
+        "title": "Digital Forensics",
+        "youtubeId": "UtDWApdO8Zk"
+      },
+      {
+        "objective": "4.9",
+        "objectiveTitle": "Security Data Sources",
+        "title": "Log Data",
+        "youtubeId": "EDru1LTYDJw"
+      },
+      {
+        "objective": "5.1",
+        "objectiveTitle": "Security Governance",
+        "title": "Security Policies",
+        "youtubeId": "5kY9kvzeWjA"
+      },
+      {
+        "objective": "5.1",
+        "objectiveTitle": "Security Governance",
+        "title": "Security Standards",
+        "youtubeId": "jBvdRpXaomk"
+      },
+      {
+        "objective": "5.1",
+        "objectiveTitle": "Security Governance",
+        "title": "Security Procedures",
+        "youtubeId": "vJINnOZyQNg"
+      },
+      {
+        "objective": "5.1",
+        "objectiveTitle": "Security Governance",
+        "title": "Security Considerations",
+        "youtubeId": "4tGFraaP48Q"
+      },
+      {
+        "objective": "5.1",
+        "objectiveTitle": "Security Governance",
+        "title": "Data Roles and Responsibilities",
+        "youtubeId": "gxNi-04yP8Q"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Risk Management",
+        "title": "Risk Management",
+        "youtubeId": "cLhUMoQS1a8"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Risk Management",
+        "title": "Risk Analysis",
+        "youtubeId": "Ykx7t54y-oo"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Risk Management",
+        "title": "Risk Management Strategies",
+        "youtubeId": "pmyuWY7Pbag"
+      },
+      {
+        "objective": "5.2",
+        "objectiveTitle": "Risk Management",
+        "title": "Business Impact Analysis",
+        "youtubeId": "myI-v3mj7Kc"
+      },
+      {
+        "objective": "5.3",
+        "objectiveTitle": "Third-party Risk",
+        "title": "Third-party Risk Assessment",
+        "youtubeId": "13KNjPexnEI"
+      },
+      {
+        "objective": "5.3",
+        "objectiveTitle": "Third-party Risk",
+        "title": "Agreement Types",
+        "youtubeId": "HSZxjj1YAh8"
+      },
+      {
+        "objective": "5.4",
+        "objectiveTitle": "Security Compliance",
+        "title": "Compliance",
+        "youtubeId": "IjJf4jLtONQ"
+      },
+      {
+        "objective": "5.4",
+        "objectiveTitle": "Security Compliance",
+        "title": "Privacy",
+        "youtubeId": "WGXrbAh0LUI"
+      },
+      {
+        "objective": "5.5",
+        "objectiveTitle": "Audits and Assessments",
+        "title": "Audits and Assessments",
+        "youtubeId": "uo2Yw720mv4"
+      },
+      {
+        "objective": "5.5",
+        "objectiveTitle": "Audits and Assessments",
+        "title": "Penetration Tests",
+        "youtubeId": "wEMzVfwBiWY"
+      },
+      {
+        "objective": "5.6",
+        "objectiveTitle": "Security Awareness",
+        "title": "Security Awareness",
+        "youtubeId": "W_Npxwk4fbI"
+      },
+      {
+        "objective": "5.6",
+        "objectiveTitle": "Security Awareness",
+        "title": "User Training",
+        "youtubeId": "WQRZMMLUkGE"
+      }
+    ]
+  }
+}

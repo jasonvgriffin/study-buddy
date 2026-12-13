@@ -20,7 +20,7 @@ test('stats leads with each test and opens that test’s own numbers', async ({ 
   await page.getByTestId('start-untimed').click();
   await expect(page.getByTestId('position')).toHaveText('Question 1 of 3');
   await page.keyboard.press('b');
-  await expect(page.getByTestId('result')).toHaveText('✗ Incorrect');
+  await expect(page.getByTestId('next')).toBeVisible();
   await page.keyboard.press('Enter');
   await expect(page.getByTestId('position')).toHaveText('Question 2 of 3');
   await page.getByRole('button', { name: 'Back', exact: true }).click();
@@ -31,7 +31,7 @@ test('stats leads with each test and opens that test’s own numbers', async ({ 
   await page.getByTestId('start-untimed').click();
   await expect(page.getByTestId('position')).toHaveText('Question 1 of 2');
   await page.keyboard.press('a');
-  await expect(page.getByTestId('result')).toHaveText('✗ Incorrect');
+  await expect(page.getByTestId('next')).toBeVisible();
   await page.keyboard.press('Enter');
   await expect(page.getByTestId('position')).toHaveText('Question 2 of 2');
   await page.getByRole('button', { name: 'Back', exact: true }).click();

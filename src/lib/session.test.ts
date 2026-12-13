@@ -5,6 +5,9 @@ import {
   drillStillOpenPrompt,
   missedDrillChoice,
   answerSession,
+  holdClock,
+  releaseHeldClock,
+  resumeWhileHeld,
   continueAfterReview,
   createDrillSession,
   createExamSession,
@@ -114,6 +117,61 @@ describe('session timer', () => {
     const resumed = resumeSession(reloaded, 9_000_000);
     expect(resumed.accumulatedMs).toBe(41 * 60 * 1000 + 12 * 1000);
     expect(elapsedMs(resumed, 9_000_000 + 1500)).toBe(41 * 60 * 1000 + 12 * 1000 + 1500);
+  });
+
+  it('holds the clock after I don\'t know and keeps it running after a correct or wrong answer', () => {
+    let session = createExamSession(deck, cards, 'timed', 1_000);
+    const correct = answerSession(session, {
+      cardId: 'c0',
+      correct: true,
+      chosenLabels: ['A'],
+      at: 4_000,
+      result: 'correct',
+    });
+    expect(correct.session.status).toBe('active');
+    expect(correct.session.runningSince).toBe(4_000);
+    expect(elapsedMs(correct.session, 9_000)).toBe(8_000);
+
+    const wrong = answerSession(correct.session, {
+      cardId: 'c1',
+      correct: false,
+      chosenLabels: ['B'],
+      at: 9_000,
+      result: 'incorrect',
+    });
+    expect(wrong.session.runningSince).toBe(9_000);
+    expect(elapsedMs(wrong.session, 12_000)).toBe(11_000);
+
+    const unknown = answerSession(wrong.session, {
+      cardId: 'c2',
+      correct: false,
+      chosenLabels: [],
+      at: 12_000,
+      result: 'unknown',
+    });
+    expect(unknown.session.status).toBe('active');
+    expect(unknown.session.runningSince).toBeNull();
+    expect(unknown.session.accumulatedMs).toBe(11_000);
+    expect(elapsedMs(unknown.session, 20_000)).toBe(11_000);
+    expect(unknown.session.index).toBe(3);
+
+    const released = releaseHeldClock(unknown.session, 20_000);
+    expect(released.runningSince).toBe(20_000);
+    expect(elapsedMs(released, 22_500)).toBe(13_500);
+    expect(releaseHeldClock(released, 23_000)).toBe(released);
+  });
+
+  it('keeps a held clock stopped when the sitting is resumed during the answer review', () => {
+    let session = createExamSession(deck, cards, 'untimed', 0);
+    session = holdClock(session, 5_000);
+    const paused = pauseSession(session, 8_000);
+    expect(paused.status).toBe('paused');
+    expect(elapsedMs(paused, 30_000)).toBe(5_000);
+    const resumed = resumeWhileHeld(paused, 30_000);
+    expect(resumed.status).toBe('active');
+    expect(resumed.runningSince).toBeNull();
+    expect(elapsedMs(resumed, 40_000)).toBe(5_000);
+    expect(resumeWhileHeld(resumed, 41_000)).toBe(resumed);
   });
 
   it('does not advance the timer while the tab is hidden', () => {

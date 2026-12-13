@@ -91,7 +91,7 @@ test('two PDFs with the same test name stay distinct in one subject', async ({ p
   await page.getByRole('button', { name: 'Start studying', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Which river runs through Cairo?' })).toBeVisible();
   await page.keyboard.press('b');
-  await expect(page.getByTestId('result')).toHaveText('✗ Incorrect');
+  await expect(page.getByTestId('next')).toBeVisible();
   await page.getByRole('button', { name: 'Back', exact: true }).click();
 
   const resume = page.getByTestId('resume-card').first();

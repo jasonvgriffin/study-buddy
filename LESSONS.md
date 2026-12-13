@@ -4,7 +4,9 @@ Read this before any change. Add a dated one-line rule when a review or bug teac
 
 ## App-specific lessons
 
-(none yet)
+- 2026-12-13: “I don't know” stops the clock by clearing `runningSince` while the sitting stays active. Setting status to paused also replaces Pause with Resume and disables the answers. Start the clock again only after the next question has painted, not in the Next click. A correct or wrong choice leaves the clock running.
+- 2026-12-13: On a lettered question the “Correct / The Answer” block under the cards repeats each choice’s explanation. Remove that block only. The cards, Next, and Watch the lesson stay. A performance question still uses its own result block.
+- 2026-12-13: Professor Messer video ids are the YouTube embed on his course page, kept only when oEmbed names him as the author. One video for an objective is that video. Several videos need one title that matches more clearly than the others (a code such as T568B counts as 568B). Otherwise the link is a YouTube search. No CompTIA exam and no verified lesson link means no link.
 
 ## General lessons (from Eve's shared app-build-lessons skill; Eve keeps this section in sync)
 
@@ -41,3 +43,6 @@ Read this before any change. Add a dated one-line rule when a review or bug teac
 - Make sure one release event builds once (concurrency group, skip CI on docs-only commits).
 - Verify the release yourself: the run succeeded, the asset is attached, the version is correct and it's signed with the same cert.
 - Check tool availability before delegating. Background helpers can't launch cloud agents, so the orchestrator launches them. (Recipe app 1.0.9.)
+- Stopping a timer by marking the whole session paused also changes the controls. Clear the clock field and leave the session active when the person is still on that screen.
+- A YouTube id taken from a publisher’s embed is a real URL. Confirm the author before bundling it, and use a search URL when more than one video fits.
+- `requestAnimationFrame` does not run while Playwright’s clock is installed until time moves forward. A test that must see the next paint should use real time, or fast-forward after the click.

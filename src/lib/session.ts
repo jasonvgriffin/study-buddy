@@ -241,6 +241,34 @@ export function resumeSession(session: LiveSession, now: number): LiveSession {
   return expireIfNeeded(next, now);
 }
 
+/** Stop the clock without leaving the question. Status stays active, so Pause is still Pause. */
+export function holdClock(session: LiveSession, now: number): LiveSession {
+  if (session.status !== 'active' || session.runningSince == null) return session;
+  return {
+    ...session,
+    accumulatedMs: elapsedMs(session, now),
+    runningSince: null,
+    updatedAt: now,
+  };
+}
+
+/** Start a held clock. A paused or finished sitting is left alone. */
+export function releaseHeldClock(session: LiveSession, now: number): LiveSession {
+  if (session.status !== 'active' || session.runningSince != null) return session;
+  return { ...session, runningSince: now, updatedAt: now };
+}
+
+/**
+ * Resume the sitting after I don't know, and keep the clock stopped.
+ * The next question on screen is what starts it again.
+ */
+export function resumeWhileHeld(session: LiveSession, now: number): LiveSession {
+  if (session.status === 'finished') return session;
+  if (session.status === 'active' && session.runningSince == null) return session;
+  const accumulatedMs = session.runningSince == null ? session.accumulatedMs : elapsedMs(session, now);
+  return { ...session, status: 'active', runningSince: null, accumulatedMs, updatedAt: now };
+}
+
 export function rehydrateSession(session: LiveSession, now: number): LiveSession {
   const normalized = normalizeSession(session);
   if (normalized.status === 'finished') return normalized;
@@ -514,7 +542,9 @@ export function answerSession(
     next.kind === 'exam' && next.answers.some((item) => item.cardId === answer.cardId)
       ? next.answers.map((item) => (item.cardId === answer.cardId ? answer : item))
       : [...next.answers, answer];
-  const updated = expireIfNeeded(settle({ ...next, answers }, answer.cardId, 'answer', answer.correct, answer.at), answer.at);
+  let updated = expireIfNeeded(settle({ ...next, answers }, answer.cardId, 'answer', answer.correct, answer.at), answer.at);
+  // I don't know stops the clock while the answer is on screen. A right or wrong pick does not.
+  if (answer.result === 'unknown' && updated.status !== 'finished') updated = holdClock(updated, answer.at);
   return { session: updated, finished: updated.status === 'finished' };
 }
 

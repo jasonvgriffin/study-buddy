@@ -48,7 +48,7 @@ test('discard and start over clears every saved study record', async ({ page }) 
   await page.locator('[data-deck-name="Practice Test 1"]').click();
   await page.getByTestId('start-untimed').click();
   await page.getByTestId('choice').filter({ hasText: 'Amazon' }).click();
-  await expect(page.getByTestId('result')).toHaveText('✗ Incorrect');
+  await expect(page.getByTestId('next')).toBeVisible();
   await page.getByRole('button', { name: 'Back' }).click();
 
   await page.getByRole('button', { name: 'Settings', exact: true }).click();

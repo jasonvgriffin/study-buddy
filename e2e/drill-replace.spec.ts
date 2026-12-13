@@ -61,7 +61,7 @@ test('drill missed cards confirms beside the button when a sitting is open', asy
   await page.getByTestId('start-untimed').click();
   await expect(page.getByRole('heading', { name: 'Which river runs through Cairo?' })).toBeVisible();
   await page.keyboard.press('b');
-  await expect(page.getByTestId('result')).toHaveText('✗ Incorrect');
+  await expect(page.getByTestId('next')).toBeVisible();
   await page.getByRole('button', { name: 'Back', exact: true }).click();
   await expect(page.getByTestId('resume')).toBeVisible();
   await expect(page.getByTestId('backup-reminder')).toHaveCount(0);
