@@ -65,7 +65,9 @@ import {
   noteHidden,
   openSkipReview,
   rehydrateSession,
+  releaseHeldClock as releaseHeldClockSession,
   resumeSession,
+  resumeWhileHeld as resumeWhileHeldSession,
   skipQuestion,
   skippedUnanswered,
   storedFlagged,
@@ -133,6 +135,10 @@ type StudyApi = {
   homeArrival: { from: Route['name']; at: number } | null;
   pause: (sessionId: string) => Promise<void>;
   resume: (sessionId: string) => Promise<void>;
+  /** Resume the sitting after I don't know and leave the clock stopped. */
+  resumeWhileHeld: (sessionId: string) => Promise<void>;
+  /** Start the clock once the next question is on screen. */
+  releaseHeldClock: (sessionId: string) => Promise<void>;
   discard: () => Promise<void>;
   removeCard: (cardId: string) => Promise<void>;
   skip: (sessionId: string, cardId: string) => Promise<void>;
@@ -839,6 +845,30 @@ export function StudyProvider({ children }: { children: ReactNode }) {
     else if (here.name !== 'session' || here.sessionId !== sessionId) navigate(`/session/${sessionId}`);
   }
 
+  async function resumeWhileHeld(sessionId: string) {
+    const session = snapRef.current?.sessions.find((item) => item.id === sessionId);
+    if (!session || session.status === 'finished') return;
+    const next = resumeWhileHeldSession(session, Date.now());
+    if (next === session) return;
+    await putSession(next);
+    patch((state) => ({
+      ...state,
+      sessions: state.sessions.map((item) => (item.id === sessionId ? next : item)),
+    }));
+  }
+
+  async function releaseHeldClock(sessionId: string) {
+    const session = snapRef.current?.sessions.find((item) => item.id === sessionId);
+    if (!session) return;
+    const next = releaseHeldClockSession(session, Date.now());
+    if (next === session) return;
+    await putSession(next);
+    patch((state) => ({
+      ...state,
+      sessions: state.sessions.map((item) => (item.id === sessionId ? next : item)),
+    }));
+  }
+
   async function discard() {
     const fresh = await wipeStudyDatabase();
     replaceSnap(fresh);
@@ -1037,6 +1067,8 @@ export function StudyProvider({ children }: { children: ReactNode }) {
       answer,
       pause,
       resume,
+      resumeWhileHeld,
+      releaseHeldClock,
       discard,
       removeCard,
       skip,
